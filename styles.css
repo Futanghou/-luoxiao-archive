@@ -98,3 +98,9 @@ html,body{overflow-x:hidden}body::before{content:"";position:fixed;inset:0;z-ind
 @font-face{font-family:"MysteryTypewriter";src:url("MysteryTypewriter-web.ttf") format("truetype");font-display:swap;font-weight:400;font-style:normal}
 :root{--serif:"YouyouYisong","Songti SC","STSong",serif;--typewriter:"MysteryTypewriter","Courier New",monospace}
 .eyebrow,.brand small,.planet-label small,.archive-no,.term .code,.stellar-event small,.parchment-art small,.figure-name small,.orbit-label,.search-section-label{font-family:var(--typewriter);letter-spacing:.18em}
+
+/* v0.8 — 全站强制使用用户字体 */
+@font-face{font-family:"YouyouYisongAll";src:url("youyouyisong-web.ttf") format("truetype");font-display:block;font-weight:400;font-style:normal}
+@font-face{font-family:"MysteryTypewriterAll";src:url("MysteryTypewriter-web.ttf") format("truetype");font-display:block;font-weight:400;font-style:normal}
+html,body,main,section,article,header,footer,nav,aside,div,p,h1,h2,h3,h4,h5,h6,span,strong,b,em,blockquote,dl,dt,dd,button,input,label,small,a{font-family:"YouyouYisongAll","Songti SC",serif!important}
+.eyebrow,.brand small,.planet-label small,.archive-no,.term .code,.stellar-event small,.parchment-art small,.figure-name small,.orbit-label,.search-section-label,.map-heading .eyebrow,.prologue-exception small,.prologue-title .eyebrow,.location-title .eyebrow,.page-title .eyebrow{font-family:"MysteryTypewriterAll","Courier New",monospace!important}
