@@ -147,3 +147,34 @@ html,body{background:#020202!important;background-image:none!important}
 body::before,.occult-field{display:none!important}
 .world-prologue,.cosmos,.page-title,.location-hero,.location-context,.location-narrative,.location-people,.location-next,.parchment-page,.codex-page{background-image:none!important;background-color:#020202!important}
 .world-prologue .geo-orbit{display:none!important}
+
+/* pending — 用户指定的四枚主导航图标 */
+.bottom-nav i{width:26px;height:26px;display:grid;place-items:center}
+.bottom-nav i img{display:block;width:25px;height:25px;object-fit:contain;filter:invert(1);opacity:.42;transition:opacity .25s ease,transform .25s ease,filter .25s ease}
+.bottom-nav button:hover i img{opacity:.72;transform:translateY(-1px)}
+.bottom-nav button.active i img{opacity:1;filter:invert(1) drop-shadow(0 0 5px rgba(255,255,255,.3))}
+@media(max-width:800px){.bottom-nav i{width:24px;height:24px}.bottom-nav i img{width:23px;height:23px}}
+
+/* pending — 落枭二人立绘统一居中 */
+.character-card .character-art{left:50%!important;right:auto!important;transform:translateX(-50%)!important;object-position:center bottom!important}
+.bai-card .character-art,.luo-card .character-art{width:82%!important;object-position:center bottom!important}
+.portrait-large img,.parchment-art img,.codex-arch img,.codex-cameo img,.cut-portrait img,.awakened-panel img{object-position:center bottom!important}
+.codex-cameo img{object-fit:contain!important;filter:none!important;opacity:1!important}
+.character-art,.portrait-large img,.parchment-art img,.codex-arch img,.codex-cameo img,.cut-portrait img,.awakened-panel img{filter:none!important;mix-blend-mode:normal!important;opacity:1!important}
+
+/* pending — 顶栏落枭徽记 */
+.brand-mark{width:48px!important;height:48px!important;border:0!important;transform:none!important;color:inherit!important;display:grid!important;place-items:center!important}
+.brand-mark img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 6px rgba(220,213,200,.12));opacity:.94}
+@media(max-width:800px){.brand-mark{width:42px!important;height:42px!important}.brand{gap:12px}.brand b{font-size:18px}}
+
+/* pending — 叙事意向插图 */
+.narrative-plate{position:relative;margin:0;background:#020202;color:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
+.narrative-plate>div{position:relative;display:grid;place-items:center;min-height:420px;padding:54px}
+.narrative-plate>div::before{content:"";position:absolute;inset:32px;border:1px solid rgba(255,255,255,.13);pointer-events:none}
+.narrative-plate img{display:block;max-width:100%;max-height:520px;object-fit:contain;filter:saturate(.78) contrast(1.06);transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .8s ease}
+.narrative-plate:hover img{transform:scale(1.025);filter:saturate(.92) contrast(1.08)}
+.narrative-plate figcaption{position:absolute;left:7%;right:7%;bottom:34px;display:grid;gap:5px;padding:18px 22px;background:linear-gradient(90deg,rgba(0,0,0,.9),rgba(0,0,0,.54),transparent);border-left:1px solid rgba(220,213,200,.55)}
+.narrative-plate figcaption small{font-family:"MysteryTypewriterAll","Courier New",monospace!important;color:#b9b2a5;letter-spacing:.18em;font-size:9px}.narrative-plate figcaption b{font-size:20px;font-weight:400}.narrative-plate figcaption span{color:#8e8b85;font-size:12px;line-height:1.7}
+.bridge-plate{max-width:1180px;margin:auto;display:grid;grid-template-columns:minmax(320px,.8fr) 1.2fr;min-height:610px}.bridge-plate>div{grid-column:1;min-height:610px;padding:42px}.bridge-plate img{height:520px}.bridge-plate figcaption{position:relative;left:auto;right:auto;bottom:auto;align-self:center;margin:70px;background:none;border-left:1px solid rgba(220,213,200,.42)}.bridge-plate figcaption b{font-size:32px}.bridge-plate figcaption span{max-width:440px;font-size:14px}
+.heart-plate{grid-column:1/-1;min-height:610px}.heart-plate>div{min-height:610px}.heart-plate img{height:520px}.heart-plate figcaption{max-width:680px}
+@media(max-width:800px){.narrative-plate>div{min-height:430px;padding:28px 20px 110px}.narrative-plate>div::before{inset:18px}.narrative-plate img{max-height:390px}.narrative-plate figcaption{left:28px;right:28px;bottom:24px;padding:14px 16px}.narrative-plate figcaption b{font-size:17px}.bridge-plate{display:block;min-height:0}.bridge-plate>div{min-height:470px;padding-bottom:34px}.bridge-plate img{height:390px}.bridge-plate figcaption{margin:0 28px 34px;padding:18px 20px}.bridge-plate figcaption b{font-size:23px}.heart-plate{min-height:500px}.heart-plate>div{min-height:500px}.heart-plate img{height:390px}}
