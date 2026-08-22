@@ -1,22 +1,20 @@
-落枭 OC 世界观设定站 · v1.2
+落枭 OC 世界观设定站 · v1.3
 ================================
 
 一、这次更新包含什么
 --------------------
 
-1. 整体视觉改为纯黑底的宇宙神秘学档案风格。
-2. 移除旧版背景中的大面积几何线条，仅保留更克制的边框、分割线与神秘学装饰。
-3. 底部导航图标依次替换为：观测台、故事、角色、档案。
-4. 洛落立绘替换为最新版本；白奕枭与洛落的立绘统一居中。
-5. 右上角品牌标识替换为新的“落枭”Logo，并调整为适合黑色背景的旧银色。
-6. 加入“长座核心”与“律桥”两张意向插图。
-7. 保留地点星云、人物阶段档案、时间线、IF 线、AU 等现有交互和内容。
+1. 使用新提供的透明底 PNG，重新替换观测台、故事、角色、档案四个导航图标。
+2. 使用新透明底立绘替换洛落人物图，并清除多余透明留白，使人物在各版式中稳定居中。
+3. 使用新透明底文件替换“长座核心”与“律桥”两张意向插图，不再沿用旧版抠图。
+4. 为样式、脚本和替换素材加入 v1.3 缓存标记，减少 Safari 继续显示旧图片的情况。
+5. 保留 v1.2 的纯黑宇宙神秘学调性、内容结构与现有交互。
 
 
 二、重要：不要把 ZIP 文件直接放进仓库
 -----------------------------------
 
-请先解压 luoxiao-webapp-v1.2.zip，再上传解压后的内容。
+请先解压 luoxiao-webapp-v1.3.zip，再上传解压后的内容。
 
 仓库根目录应直接看到：
 
@@ -37,19 +35,19 @@
   ornaments
   illustrations
 
-index.html 必须位于仓库根目录，不能再套一层 luoxiao-webapp-v1.2 文件夹。
+index.html 必须位于仓库根目录，不能再套一层 luoxiao-webapp-v1.3 文件夹。
 
 
 三、电脑端更新方式（推荐）
 --------------------------
 
-1. 解压 luoxiao-webapp-v1.2.zip。
+1. 解压 luoxiao-webapp-v1.3.zip。
 2. 打开 GitHub 仓库：
    https://github.com/MechanicFrankenstien/-luoxiao-archive
 3. 进入 Code 页面，点击 Add file → Upload files。
 4. 把解压目录中的所有文件和三个文件夹一起拖入上传区域。
 5. 等待文件上传完成。
-6. Commit message 可填写：Update Luoxiao archive to v1.2
+6. Commit message 可填写：Update Luoxiao archive to v1.3
 7. 选择 Commit directly to the main branch。
 8. 点击 Commit changes。
 9. 等待 GitHub Pages 自动部署，通常几分钟内完成，偶尔可能需要约 10 分钟。
@@ -108,7 +106,7 @@ GitHub 仓库旧链接通常会自动重定向，但 GitHub Pages 请以后使�
 
 部署完成后，可以先打开：
 
-  https://mechanicfrankenstien.github.io/-luoxiao-archive/?v=1.2
+  https://mechanicfrankenstien.github.io/-luoxiao-archive/?v=1.3
 
 若仍是旧内容，可在 iPhone / iPad 中进入：
 
@@ -121,4 +119,3 @@ GitHub 仓库旧链接通常会自动重定向，但 GitHub Pages 请以后使�
 --------------------------
 
 解压新版本 → 覆盖上传同名文件与文件夹 → Commit changes → 等待 Pages 部署 → Safari 刷新。
-
